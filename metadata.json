@@ -1,0 +1,10 @@
+
+{
+  "name": "RedFlix Multi-Platform",
+  "description": "Uma plataforma de streaming profissional de alto desempenho inspirada na Netflix e Google TV, com suporte a vídeo HLS 4K, navegação por controle remoto e recomendações inteligentes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
